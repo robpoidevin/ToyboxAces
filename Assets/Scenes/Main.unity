@@ -995,6 +995,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
       propertyPath: m_Name
       value: DrawerHandle (2)
@@ -4234,6 +4238,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
       propertyPath: m_Name
       value: DrawerHandle
@@ -4325,6 +4333,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
       propertyPath: m_Name
       value: DrawerHandle (4)
@@ -5071,6 +5083,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
       propertyPath: m_Name
       value: DrawerHandle (5)
@@ -5663,6 +5679,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
       propertyPath: m_Name
       value: DrawerHandle (6)
@@ -11860,6 +11880,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CeilingBlades
       objectReference: {fileID: 0}
+    - target: {fileID: 8089062573417005363, guid: 64d7516f44e8297469c045a91ff10af4, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: db736c257c0c2b946a0182874399f916, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -12408,6 +12432,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.x
       value: -0.58
       objectReference: {fileID: 0}
+    - target: {fileID: -3797866689915996471, guid: 9e2c327c31bb3b246a99d15315564fb8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: 9e2c327c31bb3b246a99d15315564fb8, type: 3}
       propertyPath: m_Name
       value: Door
@@ -12608,6 +12636,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -93644311446669682, guid: d03f8a09a397a074baddc256b1512b28, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: d03f8a09a397a074baddc256b1512b28, type: 3}
       propertyPath: m_Name
       value: StandingFan
@@ -12982,7 +13014,7 @@ PrefabInstance:
     - target: {fileID: -8764626251784854542, guid: 94ae756c0e8276244bb78322f6ea6363, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: db736c257c0c2b946a0182874399f916, type: 2}
+      objectReference: {fileID: 2100000, guid: 30267ff8d44b00b4b8a5d3bd3105d2e1, type: 2}
     - target: {fileID: -8679921383154817045, guid: 94ae756c0e8276244bb78322f6ea6363, type: 3}
       propertyPath: m_LocalPosition.x
       value: -9.17
@@ -15889,6 +15921,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.x
       value: -0.58
       objectReference: {fileID: 0}
+    - target: {fileID: -3797866689915996471, guid: 9e2c327c31bb3b246a99d15315564fb8, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: 9e2c327c31bb3b246a99d15315564fb8, type: 3}
       propertyPath: m_Name
       value: Door (1)
@@ -16009,6 +16045,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
       propertyPath: m_Name
       value: DrawerHandle (3)
@@ -19719,6 +19759,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
       propertyPath: m_Name
       value: DrawerHandle (7)
@@ -19810,6 +19854,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 408f448259814db49ad09280bbe5f5bc, type: 2}
     - target: {fileID: 919132149155446097, guid: e3773e6b01c644048a4e969714d1bc59, type: 3}
       propertyPath: m_Name
       value: DrawerHandle (1)
