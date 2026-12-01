@@ -955,9 +955,8 @@ MonoBehaviour:
   decreaseVert: 7700000011010000i
   decreaseHor: 6100000014010000i
   confirmButtons: 200000000f010000i
-  exitMenu: 1b000000i
+  backButtons: 1b00000008000000i
   activeButton: 0
-  descText: {fileID: 1625454347}
 --- !u!114 &271535020
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -28,11 +28,11 @@ public class Pause : MonoBehaviour
         }
         else if (Input.GetKeyDown(KeyCode.Escape) && isPaused && onPage1)
         {
-            UnpauseGame();
+            //UnpauseGame();
         }
         else if (Input.GetKeyDown(KeyCode.Escape) && isPaused && !onPage1)
         {
-            ToPage1();
+            //ToPage1();
         }
     }
     public void PauseGame()
@@ -41,7 +41,7 @@ public class Pause : MonoBehaviour
         pauseMenu.SetActive(true);
         Time.timeScale = 0;
         isPaused = true;
-        onPage1 = true;
+        //onPage1 = true;
         pauseMenu.SetActive(true);
     }
     public void UnpauseGame()
@@ -56,19 +56,24 @@ public class Pause : MonoBehaviour
     }
     public void ToPage1()
     {
+        /*
         page1.SetActive(true);
         page2.SetActive(false);
         onPage1 = true;
+        */
     }
     public void ToPage2()
     {
+        /*
         page1.SetActive(false);
         page2.SetActive(true);
         onPage1 = false;
+        */
     }
     public void SwapNormie()
     {
         normieOn = !normieOn;
+        /*
         if (normieOn)
         {
             normieToggle.GetComponent<Image>().color = Color.white;
@@ -77,6 +82,7 @@ public class Pause : MonoBehaviour
         {
             normieToggle.GetComponent<Image>().color = Color.black;
         }
+        */
         player.GetComponent<PlaneScript>().isNormie = normieOn;
     }
     public void InvertY()
