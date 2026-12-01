@@ -6,6 +6,7 @@ public class Pause : MonoBehaviour
     public bool isPaused = false;
     public bool onPage1 = true;
     public bool normieOn = false;
+    public bool inverseY = true;
     public GameObject pauseMenu;
     public GameObject page1;
     public GameObject page2;
@@ -14,7 +15,7 @@ public class Pause : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        page2.SetActive(false);
+        //page2.SetActive(false);
         pauseMenu.SetActive(false);
     }
 
@@ -77,5 +78,10 @@ public class Pause : MonoBehaviour
             normieToggle.GetComponent<Image>().color = Color.black;
         }
         player.GetComponent<PlaneScript>().isNormie = normieOn;
+    }
+    public void InvertY()
+    {
+        inverseY = !inverseY;
+        player.GetComponent<PlaneScript>().isInvertedY = inverseY;
     }
 }

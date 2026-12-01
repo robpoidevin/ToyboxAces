@@ -7,6 +7,7 @@ public class PlaneScript : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     Rigidbody rb;
     public bool isNormie;
+    public bool isInvertedY;
 
     [Header("Propeller")]
     public GameObject propeller;
@@ -61,8 +62,8 @@ public class PlaneScript : MonoBehaviour
         {
             yaw = Input.GetAxis("Horizontal");
             roll = Input.GetAxis("TurnPlane");
-            pitch = pitch * -1;
         }
+        if (!isInvertedY) { pitch = pitch * -1; }
         
         if (Input.GetKey(KeyCode.Space) && speed > 1)
         {

@@ -18,6 +18,8 @@ public class MenuDefinition : MonoBehaviour
     private List<ButtonDefinition> menuButtonDefinitions = new List<ButtonDefinition>();
     private List<Button> menuButtons = new List<Button>();
     private List<Animator> menuAnimators = new List<Animator>();
+    public GameObject previousMenu = null;
+    public bool canInteract = true;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void Awake()
     {
@@ -51,5 +53,9 @@ public class MenuDefinition : MonoBehaviour
     public List<Animator> GetAnimators()
     {
         return menuAnimators;
+    }
+    public void SetInteractable(bool _canInteract)
+    {
+        canInteract = _canInteract;
     }
 }

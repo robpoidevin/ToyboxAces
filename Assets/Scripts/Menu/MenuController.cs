@@ -17,7 +17,9 @@ public class MenuController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void Start()
     {
+        activeMenu.SetActive(true);
         UpdateActiveMenuDefinition();
+        SetActiveMenu(activeMenu);
     }
     public void Update()
     {
@@ -99,7 +101,9 @@ public class MenuController : MonoBehaviour
     }
     public void SetActiveMenu(GameObject menu)
     {
+        activeMenuDefinitions.canInteract = false;
         activeMenu = menu;
+        activeMenuDefinitions.canInteract = true; ;
         activeButton = 0;
         if (activeMenu != null)
         {

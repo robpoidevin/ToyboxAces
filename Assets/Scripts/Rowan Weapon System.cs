@@ -106,10 +106,10 @@ public class RowanWeaponSystem : MonoBehaviour
 
     IEnumerator Reload()
     {
+        ammoAnimator.enabled = true;
         ammoFillAnimator.SetBool("isReloading", true);
         ammoUI.text = $"RELOAD";
         ammoShadow.text = $"RELOAD";
-        ammoAnimator.enabled = true;
         ammoAnimator.SetTrigger("startReloading");
         yield return new WaitForSeconds(gunReloadTime);
         ammo = maxAmmo;
