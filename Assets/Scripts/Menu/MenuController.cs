@@ -1,11 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
+using TMPro;
 
 public class MenuController : MonoBehaviour
 {
     public GameObject activeMenu;
     public AudioSource backgroundAudio;
     public Pause pause;
+    public TextMeshProUGUI descText;
 
     public List<KeyCode> increaseVert;
     public List<KeyCode> increaseHor;
@@ -80,6 +82,7 @@ public class MenuController : MonoBehaviour
             int newActive = Utility.WrapAround(activeMenuDefinitions.GetButtonCount(), activeButton, increment);
             activeMenuDefinitions.GetButtonDefinitions()[activeButton].SwappedOff();
             activeMenuDefinitions.GetButtonDefinitions()[newActive].SwappedTo();
+            descText.text = activeMenuDefinitions.GetButtonDefinitions()[newActive].descText;
             return newActive;
         }
         else
@@ -124,6 +127,6 @@ public class MenuController : MonoBehaviour
 
             activeMenuDefinitions.GetButtonDefinitions()[i].SwappedOff();
         }
-        activeMenuDefinitions.GetButtonDefinitions()[0].SwappedTo();
+        SwitchCurrentButton(0);
     }
 }

@@ -950,6 +950,7 @@ MonoBehaviour:
   activeMenu: {fileID: 926879076}
   backgroundAudio: {fileID: 0}
   pause: {fileID: 662720697}
+  descText: {fileID: 1625454347}
   increaseVert: 7300000012010000i
   increaseHor: 6400000013010000i
   decreaseVert: 7700000011010000i
@@ -17524,6 +17525,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 926879078}
     m_Modifications:
+    - target: {fileID: 3559961952063502312, guid: 4dc43388fa4c6344ab07871a281a7f33, type: 3}
+      propertyPath: descText
+      value: ' '
+      objectReference: {fileID: 0}
     - target: {fileID: 3559961952063502312, guid: 4dc43388fa4c6344ab07871a281a7f33, type: 3}
       propertyPath: hoverDisplay
       value: 
