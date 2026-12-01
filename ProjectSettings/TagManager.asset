@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - touchable
+  - Missle
   layers:
   - Default
   - TransparentFX
@@ -12,8 +13,8 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
+  - P1
+  - P1 Bullet
   - 
   - 
   - 

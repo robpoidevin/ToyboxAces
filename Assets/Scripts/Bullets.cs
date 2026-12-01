@@ -13,7 +13,6 @@ public class Bullets : MonoBehaviour
     {
         collider = GetComponent<CapsuleCollider>();
         rb = GetComponent<Rigidbody>();
-        StartCoroutine(EnableCollider());
     }
 
     void Update()
@@ -25,11 +24,7 @@ public class Bullets : MonoBehaviour
     {
         //Instantiate(spark, transform.position, Quaternion.identity);      If we want contact particles we add it here
         Destroy(gameObject);
+        
     }
-    
-    IEnumerator EnableCollider()
-    {
-        yield return new WaitForSeconds(1.0f);
-        collider.enabled = true;
-    }
+
 }
