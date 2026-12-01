@@ -1053,7 +1053,7 @@ GameObject:
   - component: {fileID: 340879429}
   - component: {fileID: 340879427}
   - component: {fileID: 340879428}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Left Barrel Particle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3633,7 +3633,7 @@ GameObject:
   - component: {fileID: 409369168}
   - component: {fileID: 409369170}
   - component: {fileID: 409369169}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlaneBody
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -3850,7 +3850,7 @@ GameObject:
   - component: {fileID: 428292665}
   - component: {fileID: 428292664}
   - component: {fileID: 428292663}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PropellerHand
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -5740,7 +5740,7 @@ GameObject:
   - component: {fileID: 1020965628}
   - component: {fileID: 1020965627}
   - component: {fileID: 1020965626}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: GDWIII_MitsubishiA6MZero_Material (1)
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -12052,7 +12052,7 @@ GameObject:
   - component: {fileID: 1319106547}
   - component: {fileID: 1319106549}
   - component: {fileID: 1319106548}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Fin
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -12266,7 +12266,7 @@ GameObject:
   - component: {fileID: 1327706497}
   - component: {fileID: 1327706499}
   - component: {fileID: 1327706498}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Wings
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -12354,7 +12354,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1353667423}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PropellerAnchor
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -12734,7 +12734,7 @@ GameObject:
   - component: {fileID: 1481256839}
   - component: {fileID: 1481256841}
   - component: {fileID: 1481256840}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BackWings
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -13466,7 +13466,7 @@ GameObject:
   - component: {fileID: 1677752541}
   - component: {fileID: 1677752543}
   - component: {fileID: 1677752542}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cockpit
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -13556,7 +13556,7 @@ GameObject:
   - component: {fileID: 1678472866}
   - component: {fileID: 1678472864}
   - component: {fileID: 1678472865}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Right Barrel Particlee
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16491,7 +16491,7 @@ GameObject:
   - component: {fileID: 1889734281}
   - component: {fileID: 1889734280}
   - component: {fileID: 1889734279}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Main Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
@@ -16627,7 +16627,7 @@ GameObject:
   - component: {fileID: 1893307896}
   - component: {fileID: 1893307898}
   - component: {fileID: 1893307897}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PropellerCore
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -17044,7 +17044,7 @@ GameObject:
   - component: {fileID: 1934987971}
   - component: {fileID: 1934987973}
   - component: {fileID: 1934987972}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: GunBarrelOut
   m_TagString: Untagged
   m_Icon: {fileID: 0}
