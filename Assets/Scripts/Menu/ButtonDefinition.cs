@@ -28,6 +28,7 @@ public class ButtonDefinition : MonoBehaviour
     public float confirmTime;
 
     public string descText = "Unimplemented";
+    public GameObject previousMenu = null;
     public GameObject hoverDisplay = null;
     public ButtonColourTarget hoverDisplayColourTarget = ButtonColourTarget.TEXT;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -41,11 +42,19 @@ public class ButtonDefinition : MonoBehaviour
         {
             if (selected)
             {
-                Image.color = selectedTint;
+                for (int i = 0; i < meAndChildrenIColour.Count; i++)
+                {
+                    if (meAndChildrenIColour[i].GetComponent<Image>() != null) meAndChildrenIColour[i].GetComponent<Image>().color = selectedTint;
+                    else if (meAndChildrenIColour[i].GetComponent<TextMeshProUGUI>() != null) meAndChildrenIColour[i].GetComponent<TextMeshProUGUI>().color = selectedTint;
+                }
             }
             else
             {
-                Image.color = unselectedTint;
+                for (int i = 0; i < meAndChildrenIColour.Count; i++)
+                {
+                    if (meAndChildrenIColour[i].GetComponent<Image>() != null) meAndChildrenIColour[i].GetComponent<Image>().color = unselectedTint;
+                    else if (meAndChildrenIColour[i].GetComponent<TextMeshProUGUI>() != null) meAndChildrenIColour[i].GetComponent<TextMeshProUGUI>().color = unselectedTint;
+                }
             }
         }
         

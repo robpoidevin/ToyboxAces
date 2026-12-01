@@ -5,12 +5,14 @@ public class MenuController : MonoBehaviour
 {
     public GameObject activeMenu;
     public AudioSource backgroundAudio;
+    public Pause pause;
 
     public List<KeyCode> increaseVert;
     public List<KeyCode> increaseHor;
     public List<KeyCode> decreaseVert;
     public List<KeyCode> decreaseHor;
     public List<KeyCode> confirmButtons;
+    public List<KeyCode> backButtons;
 
     private MenuDefinition activeMenuDefinitions;
     public int activeButton = 0;
@@ -60,6 +62,13 @@ public class MenuController : MonoBehaviour
             if (Input.GetKeyDown(confirmButtons[i]))
             {
                 ClickCurrentButton();
+            }
+        }
+        for (int i = 0; i < backButtons.Count; i++)
+        {
+            if (Input.GetKeyDown(backButtons[i]))
+            {
+                if (activeMenuDefinitions.previousMenu) SetActiveMenu(activeMenuDefinitions.previousMenu); else pause.UnpauseGame();
             }
         }
         activeButton = newActive;
