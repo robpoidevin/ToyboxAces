@@ -164,6 +164,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bullets
   bulletPrefab: {fileID: 0}
+  speed: 8
 --- !u!198 &2556789227752995642
 ParticleSystem:
   m_ObjectHideFlags: 0

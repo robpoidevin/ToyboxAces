@@ -18,7 +18,7 @@ public class Missile : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        rb.linearVelocity = transform.up * 3f;
+        rb.linearVelocity = transform.up * 6f;
     }
 
     void OnCollisionEnter(Collision collision)
@@ -33,4 +33,6 @@ public class Missile : MonoBehaviour
         yield return new WaitForSeconds(1.0f);
         collider.enabled = true;
     }
+
+    
 }

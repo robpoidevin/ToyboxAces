@@ -5,7 +5,7 @@ public class Bullets : MonoBehaviour
 {
     
     public GameObject bulletPrefab;
-    private float speed;
+    public float speed;
     CapsuleCollider collider;
     Rigidbody rb;
     
@@ -18,7 +18,7 @@ public class Bullets : MonoBehaviour
 
     void Update()
     {
-        rb.linearVelocity = transform.up * 3f;
+        rb.linearVelocity = transform.up * speed;
     }
 
     void OnCollisionEnter(Collision collision)
