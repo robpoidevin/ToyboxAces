@@ -84,7 +84,6 @@ public class PlaneScript : MonoBehaviour
             speed += 1f;
         }
         //transform.Rotate(new Vector3(0, 0, 0.1f));
-        //Debug.Log(rb.angularVelocity.z);
         if (speed < speedLineLowerBound) 
         { 
             speedLines.SetActive(false); 
