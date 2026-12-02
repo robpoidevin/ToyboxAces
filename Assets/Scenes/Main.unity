@@ -678,56 +678,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &161651327
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 161651328}
-  - component: {fileID: 161651329}
-  m_Layer: 0
-  m_Name: ScoreManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &161651328
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 161651327}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 11.45795, y: 7.55759, z: 7.07591}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 168308058}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &161651329
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 161651327}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1280037a795288e43bbc8a97a91d467f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
-  ring1: {fileID: 1171731747}
-  ring2: {fileID: 377088697}
-  ring3: {fileID: 1668965593}
-  ring4: {fileID: 777186017}
-  ring5: {fileID: 1999928754}
-  ring6: {fileID: 311455514}
 --- !u!1 &168308057
 GameObject:
   m_ObjectHideFlags: 0
@@ -757,7 +707,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 161651328}
   - {fileID: 1074332044}
   - {fileID: 1328066446}
   - {fileID: 1073140887}
@@ -1157,6 +1106,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -10.08
@@ -1197,9 +1150,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -8.024
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1286,11 +1247,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 289195474}
   m_CullTransparentMesh: 1
---- !u!1 &311455514 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
-  m_PrefabInstance: {fileID: 1758924680}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &330556464
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3785,11 +3741,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &377088697 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
-  m_PrefabInstance: {fileID: 1073140886}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &383909404
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3875,6 +3826,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.3
@@ -3915,9 +3870,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 89.74
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring18
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4483,6 +4446,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.3
@@ -4523,9 +4490,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -72.325
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring17
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5534,6 +5509,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: dbefbdbd4c69e1b4ab45d2b9186fd02b, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.08
@@ -5574,9 +5553,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5586,11 +5573,6 @@ PrefabInstance:
 --- !u!4 &760835267 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
-  m_PrefabInstance: {fileID: 760835266}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &777186017 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
   m_PrefabInstance: {fileID: 760835266}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &810147316
@@ -5704,6 +5686,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.75
@@ -5744,9 +5730,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6174,6 +6168,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -15.93
@@ -6214,9 +6212,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -1.546
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring16
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6534,6 +6540,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.3
@@ -6574,9 +6584,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring19
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6824,6 +6842,7 @@ GameObject:
   - component: {fileID: 1020965626}
   - component: {fileID: 1020965632}
   - component: {fileID: 1020965633}
+  - component: {fileID: 1020965634}
   m_Layer: 6
   m_Name: GDWIII_MitsubishiA6MZero_Material (1)
   m_TagString: Player
@@ -7097,6 +7116,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1020965634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1020965625}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1280037a795288e43bbc8a97a91d467f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
+  score: 0
 --- !u!1 &1024704271
 GameObject:
   m_ObjectHideFlags: 0
@@ -9720,6 +9752,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.34
@@ -9760,9 +9796,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring13
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9786,6 +9830,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: dbefbdbd4c69e1b4ab45d2b9186fd02b, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.73
@@ -9826,9 +9874,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9852,6 +9908,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: dbefbdbd4c69e1b4ab45d2b9186fd02b, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.68
@@ -9892,9 +9952,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9922,6 +9990,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.3
@@ -9962,9 +10034,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -88.46701
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring20
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10300,11 +10380,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1150709429}
   m_CullTransparentMesh: 1
---- !u!1 &1171731747 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
-  m_PrefabInstance: {fileID: 1328066445}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1203419551
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13354,6 +13429,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: dbefbdbd4c69e1b4ab45d2b9186fd02b, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.69
@@ -13394,9 +13473,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14433,6 +14520,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: dbefbdbd4c69e1b4ab45d2b9186fd02b, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.68
@@ -14473,9 +14564,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14834,6 +14933,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 10.93
@@ -14874,9 +14977,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 12.588
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15499,6 +15610,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.34
@@ -15539,9 +15654,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring12
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15574,6 +15697,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -7.4
@@ -15614,9 +15741,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15743,6 +15878,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.3549995
@@ -15783,9 +15922,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring14
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16111,11 +16258,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 9.9416, y: 5.7986603, z: 4.9996853}
   m_Center: {x: -0.0126109505, y: 2.3993304, z: 0.2257963}
---- !u!1 &1668965593 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
-  m_PrefabInstance: {fileID: 1238222777}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1677752540
 GameObject:
   m_ObjectHideFlags: 0
@@ -18542,6 +18684,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -13.21
@@ -18582,9 +18728,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18914,6 +19068,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -12.17
@@ -18954,9 +19112,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18984,6 +19150,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.34
@@ -19024,9 +19194,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring11
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19054,6 +19232,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b3f96be105a61704eaf4e89361a45491, type: 2}
+    - target: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 2142829022698162086, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.34
@@ -19094,9 +19276,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4178175299247121065, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
       propertyPath: m_Name
       value: Ring10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6453377753788238886, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
+      propertyPath: m_TagString
+      value: Ring
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -22437,11 +22627,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.14871842, y: 0.07977952, z: 0.020799968}
   m_Center: {x: 0.0037117137, y: 0.0032854744, z: -0.04664164}
---- !u!1 &1999928754 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1385924599064948413, guid: 5780e0a3af73f654cbd84cfc5dd111b5, type: 3}
-  m_PrefabInstance: {fileID: 281628083}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2014933884
 GameObject:
   m_ObjectHideFlags: 0
