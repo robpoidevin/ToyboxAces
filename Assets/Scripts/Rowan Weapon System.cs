@@ -123,8 +123,8 @@ public class RowanWeaponSystem : MonoBehaviour
     {
         missileAnimator.SetBool("isReloading", true);
         yield return new WaitForSeconds(missileCooldown);
-        canMissile = true;
         missileAnimator.SetBool("isReloading", false);
         missileFillAnimator.SetTrigger("doneReloading");
+        canMissile = true;
     }
 }
