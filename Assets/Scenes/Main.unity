@@ -902,7 +902,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: FLY THROUGH ALL SIX RINGS TO WIN!!!
+  m_text: FLY THROUGH ALL THE RINGS TO WIN!!!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c90f7beb3c49088418226e961781e21e, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: e80339b8449610147958342a3d324dc1, type: 2}
