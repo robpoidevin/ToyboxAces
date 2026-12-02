@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 5047340648294880686}
   - component: {fileID: 5104063655216394539}
   - component: {fileID: 52051865868350905}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Missle
   m_TagString: Missle
   m_Icon: {fileID: 0}
@@ -114,7 +114,7 @@ CapsuleCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 2
   m_Radius: 0.5
   m_Height: 2
@@ -2442,7 +2442,7 @@ GameObject:
   - component: {fileID: 3900676607862230138}
   - component: {fileID: 8048842422237497815}
   - component: {fileID: 8066514174504156287}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Sparks
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4740,7 +4740,7 @@ GameObject:
   - component: {fileID: 3979751499390952665}
   - component: {fileID: 6558014757452666705}
   - component: {fileID: 8192586841162721488}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Lines
   m_TagString: Untagged
   m_Icon: {fileID: 0}
