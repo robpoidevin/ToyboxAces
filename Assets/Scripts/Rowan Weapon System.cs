@@ -12,7 +12,7 @@ public class RowanWeaponSystem : MonoBehaviour
     public ParticleSystem barrelRight;
     public float bulletDelay;
     bool canFire = true;
-    bool fireLeft = true;
+    public bool fireLeft = true;
     Vector3 missilePos = new Vector3(0, -0.02f, 0);
     Vector3 bulletPosL = new Vector3(-0.06f, -0.008f, 0.05f);
     Vector3 bulletPosR = new Vector3(0.06f, -0.008f, 0.05f);
@@ -71,13 +71,13 @@ public class RowanWeaponSystem : MonoBehaviour
                 if (fireLeft)
                 {
                     barrelLeft.Play();
-                    Instantiate(bullet, transform.position + bulletPosL, transform.rotation * Quaternion.Euler(90, 0, 0));
+                    Instantiate(bullet, barrelLeft.transform.position, transform.rotation * Quaternion.Euler(90, 0, 0));
                 }
                 else
                 {
 
                     barrelRight.Play();
-                    Instantiate(bullet, transform.position + bulletPosR, transform.rotation * Quaternion.Euler(90, 0, 0));
+                    Instantiate(bullet, barrelRight.transform.position, transform.rotation * Quaternion.Euler(90, 0, 0));
                 }
                 ammo--;
                 canFire = false;
