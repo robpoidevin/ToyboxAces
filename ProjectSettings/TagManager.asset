@@ -6,6 +6,7 @@ TagManager:
   tags:
   - touchable
   - Missle
+  - Bullet
   layers:
   - Default
   - TransparentFX
