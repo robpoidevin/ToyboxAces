@@ -180,3 +180,17 @@ The room felt a bit empty, so I added a cool toy holographic basketball to the s
 Ball Shader
 The ball felt like it was just a sphere, so I gave it Phong lighting alongside its texture. That way it would look more like rubber, while also having a bumpy texture. The Phong works by combining Ambient, Diffuse, and Specular together into one lighting module. The texture works using a normal map, which converts rgb to normal values, making the flat object look like it has detailed texture. I feel like this enhances the game by making the ball actually feel like a ball instead of just a bumpy sphere. <img width="296" height="251" alt="image" src="https://github.com/user-attachments/assets/3d1ce519-ea50-4857-ad51-081216802614" />
 
+
+ **Liam's Contributions**
+Light Emission with Glass
+The glass attached to the fan needed to appear as a light source as we want to have proper shadows inside the room so we need to add a light source inside. This was chosen as a light in the bedroom is common sense. I made a glass shader using noise and transparency to make a clear but imperfect glass appearance and added an emission of the color the light was to look as if its an old light that's glowing. 
+<img width="575" height="372" alt="image" src="https://github.com/user-attachments/assets/4c240b0c-97f9-4384-936f-45a273454e11" />
+<img width="305" height="243" alt="image" src="https://github.com/user-attachments/assets/8b185dbc-7195-44af-8991-8478540ecc26" />
+
+
+Speed Boost Fire
+We wanted to add a appearance to the plane to give it more power when you speed up while maintaining the cartoonish art style and imaginary aspects of the game. The outline shader takes the vertices and normal and goes out away from it by the set distance and applies the color. There is a threshold for where in the model it starts to shake so that the entire thing does not shake just past a certain point. A combination of a sine wave on the x and z axis makes it appear to somewhat rotate while y makes it move up and down to mimic fire. Finally the HDR for the glow and a Fresnel affect to add a bright pop into the fire to make it look a bit more powerful.
+<img width="476" height="281" alt="image" src="https://github.com/user-attachments/assets/bc418c24-1b05-4e00-9a84-7f2c1d6f6663" />
+<img width="323" height="136" alt="image" src="https://github.com/user-attachments/assets/cf219597-b1b8-4b98-9489-b35c0e34e17e" />
+<img width="304" height="472" alt="image" src="https://github.com/user-attachments/assets/9ee81875-d178-4481-b18b-799a1c378307" />
+
