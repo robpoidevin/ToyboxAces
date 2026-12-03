@@ -11,6 +11,7 @@ public class PlaneScript : MonoBehaviour
 
     [Header("Propeller")]
     public GameObject propeller;
+    public GameObject speedBoost;
     public float maxPropellerSpeed;
     public float propellerSpeed;
     [Header("Plane")]
@@ -68,10 +69,19 @@ public class PlaneScript : MonoBehaviour
         if (Input.GetKey(KeyCode.Space) && speed > 1)
         {
             maxSpeed = 200;
+            if (speedBoost != null)
+            {
+                speedBoost.SetActive(true);
+            }
+            
         }
         else if (!Input.GetKey(KeyCode.Space))
         {
             maxSpeed = 100;
+            if (speedBoost != null)
+            {
+                speedBoost.SetActive(false);
+            }
         }
 
         propellerSpeed = Mathf.Clamp(propellerSpeed, 0f, maxPropellerSpeed);
