@@ -6,21 +6,21 @@ Shader "Custom/URP_EnhancedHologram"
 
     {
 
-        _MainTex ("Main Texture", 2D) = "white" {}  // Main texture
+        _MainTex ("Main Texture", 2D) = "white" {}
 
-        _LineColor ("Line Color", Color) = (0, 1, 1, 1)  // Color of the scan lines
+        _LineColor ("Line Color", Color) = (0, 1, 1, 1)
 
-        _FresnelColor ("Fresnel Color", Color) = (0, 0.8, 1, 1)  // Color of the rim effect
+        _FresnelColor ("Fresnel Color", Color) = (0, 0.8, 1, 1)
 
-        _RimIntensity ("Rim Intensity", Float) = 1.5  // Strength of the rim lighting
+        _RimIntensity ("Rim Intensity", Float) = 1.5
 
-        _FresnelPower ("Fresnel Power", Range(1, 5)) = 2.0  // Power for the fresnel rim effect
+        _FresnelPower ("Fresnel Power", Range(1, 5)) = 2.0
 
-        _LineSpeed ("Line Speed", Float) = 1.0  // Speed of the scanning lines
+        _LineSpeed ("Line Speed", Float) = 1.0
 
-        _LineFrequency ("Line Frequency", Float) = 10.0  // Frequency of scan lines
+        _LineFrequency ("Line Frequency", Float) = 10.0
 
-        _Transparency ("Transparency", Range(0, 1)) = 0.5  // Transparency control
+        _Transparency ("Transparency", Range(0, 1)) = 0.5
 
     }
 
@@ -29,8 +29,6 @@ Shader "Custom/URP_EnhancedHologram"
     {
 
         Tags { "RenderPipeline" = "UniversalRenderPipeline" "Queue" = "Transparent" "RenderType" = "Transparent" }
-
-        // Transparency blending
 
         Blend SrcAlpha OneMinusSrcAlpha
 
@@ -48,37 +46,30 @@ Shader "Custom/URP_EnhancedHologram"
 
            
 
-// Vertex input structure
-
             struct Attributes
 
             {
 
-                float4 positionOS : POSITION;   // Object space position
+                float4 positionOS : POSITION;
 
-                float3 normalOS : NORMAL;       // Object space normal
-
-                float2 uv : TEXCOORD0;          // Texture coordinates
+                float3 normalOS : NORMAL;
+                float2 uv : TEXCOORD0;
 
             };
-
-            // Data passed to fragment shader
 
             struct Varyings
 
             {
 
-                float4 positionHCS : SV_POSITION;  // Clip-space position
+                float4 positionHCS : SV_POSITION;
 
-                float3 normalWS : TEXCOORD1;       // World space normal
+                float3 normalWS : TEXCOORD1;
 
-                float3 viewDirWS : TEXCOORD2;      // World space view direction
+                float3 viewDirWS : TEXCOORD2;
 
-                float2 uv : TEXCOORD0;             // Texture coordinates
+                float2 uv : TEXCOORD0;
 
             };
-
-            // Material properties
 
             TEXTURE2D(_MainTex);
 
@@ -98,7 +89,6 @@ Shader "Custom/URP_EnhancedHologram"
 
             float _Transparency;
 
- // Vertex shader
 
             Varyings vert(Attributes IN)
 
@@ -106,19 +96,11 @@ Shader "Custom/URP_EnhancedHologram"
 
                 Varyings OUT;
 
-                // Transform object space position to clip space
-
                 OUT.positionHCS = TransformObjectToHClip(IN.positionOS.xyz);      
-
-                // Transform normal to world space
 
                 OUT.normalWS = normalize(TransformObjectToWorldNormal(IN.normalOS));
 
-                // Calculate view direction in world space
-
                 OUT.viewDirWS = normalize(GetWorldSpaceViewDir(IN.positionOS.xyz));
-
-                // Pass through the UV coordinates
 
                 OUT.uv = IN.uv;
 
@@ -126,17 +108,10 @@ Shader "Custom/URP_EnhancedHologram"
 
             }
 
-            // Fragment shader
-
             half4 frag(Varyings IN) : SV_Target
 
             {
-
-                // Sample the main texture
-
                 half4 texColor = SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex, IN.uv);
-
-                // Fresnel effect (rim lighting)
 
                 half3 normalWS = normalize(IN.normalWS);
 
@@ -146,17 +121,11 @@ Shader "Custom/URP_EnhancedHologram"
 
                 half3 fresnelColor = _FresnelColor.rgb * fresnel * _RimIntensity;
 
-                // Scrolling lines effect
-
                 float lineValue = sin(IN.uv.y * _LineFrequency + 3 + _Time.y * _LineSpeed);
 
-                half3 lineColor = _LineColor.rgb * step(0.5, lineValue);  // Creates sharp scan lines
-
-                // Combine the texture color, fresnel rim, and scan lines
+                half3 lineColor = _LineColor.rgb * step(0.5, lineValue);
 
                 half3 finalColor = texColor.rgb + fresnelColor + lineColor;
-
-                // Apply transparency
 
                 return half4(finalColor, _Transparency);
 
