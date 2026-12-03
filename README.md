@@ -16,7 +16,7 @@ Liam Toews
 - Wrote the proposal
 - Update ReadME
 
-Team members presenting their contributions and takeaways:
+**Old video of team members presenting their contributions and takeaways:**
 
 https://www.youtube.com/watch?v=UzIMQDhmygE
 
@@ -138,7 +138,7 @@ The win condition for the time being is to fly the plane into the pot. Since we 
 
 <img width="590" height="349" alt="image" src="https://github.com/user-attachments/assets/a8335acc-f545-4bbd-9630-d0f2d675f3dc" />
 
-Gameplay Showcase:
+Old Gameplay Showcase:
 https://youtu.be/-Rg9p9Dj1a4
 
 **References** 
@@ -150,7 +150,8 @@ Child's Drawing - https://yourelc.com.au/why-drawing-good-for-child/
 ----------------------------------------------------------
  **Final Project Submission**
 
-Video: [https://youtu.be/xbCGh_uUQtk](url)
+
+**Final Video:** [https://youtu.be/xbCGh_uUQtk](url)
 
  **Ryan's Contributions**
 
@@ -221,6 +222,12 @@ Added in new weapon system with firing bullets and missiles.
 What was discarded
 
 The toon shader was discarded since we did not like the effect it had on the scene.
+
+**References** 
+Skybox - https://opengameart.org/content/cloudy-skyboxes-0 
+Water bump map - https://www.cadhatch.com/seamless-water-textures 
+tv error texture - https://www.shutterstock.com/image-illustration/seamless-no-signal-transmission-error-color-2175982267 
+Child's Drawing - https://yourelc.com.au/why-drawing-good-for-child/
 
 <img width="323" height="136" alt="image" src="https://github.com/user-attachments/assets/cf219597-b1b8-4b98-9489-b35c0e34e17e" />
 
