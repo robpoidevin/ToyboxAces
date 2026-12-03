@@ -196,6 +196,30 @@ We wanted to add a appearance to the plane to give it more power when you speed 
 
 <img width="476" height="281" alt="image" src="https://github.com/user-attachments/assets/bc418c24-1b05-4e00-9a84-7f2c1d6f6663" />
 
+**Final Project Reflections**
+
+250 Word Team reflection
+
+What worked
+
+The project has had very few problems with shadows and lighting, and those aspects have turned out great. Glass and water shaders have worked very well at the fishtank area. Textures turned out great thanks to lighting and the bump shader. Lighting works and is toggleable. Color grading works and so does the TV glow effect. Most of the other shaders have also worked well in the project.
+
+What didn’t
+
+Color grading in shaderlab is not viable since URP does not work with Unity’s OnRenderImage function that was laid out in class. The version control was poor initially since all group members worked on the same scene which caused many conflicts. The plane player was a struggle making accurate physics and making gravity work in a fun way. The fabric shader was too complicated to implement in the Universal Render Pipeline.
+
+What changed
+
+We stayed very close to our original plan in our proposal document, but we did add a toggle for the textures on many objects inside the scene and added some new UI and vfx shaders to enhance the player experience.
+
+What was updated
+
+Added in new weapon system with firing bullets and missiles.
+
+What was discarded
+
+The toon shader was discarded since we did not like the effect it had on the scene.
+
 <img width="323" height="136" alt="image" src="https://github.com/user-attachments/assets/cf219597-b1b8-4b98-9489-b35c0e34e17e" />
 
 <img width="304" height="472" alt="image" src="https://github.com/user-attachments/assets/9ee81875-d178-4481-b18b-799a1c378307" />
