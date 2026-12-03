@@ -145,4 +145,24 @@ https://youtu.be/-Rg9p9Dj1a4
 Skybox - https://opengameart.org/content/cloudy-skyboxes-0 
 Water bump map - https://www.cadhatch.com/seamless-water-textures 
 tv error texture - https://www.shutterstock.com/image-illustration/seamless-no-signal-transmission-error-color-2175982267 
+
+
+ **Final Project Submission**
+
+ **Ryan's Contributions**
+
+ Bump toggle
+ The same objects that have togglable light also have togglable textures by using the B button to disable / enable the normal map. This is done by have a float property of 1 to have normal mapping and when the B button is pressed it makes the value negative to disable the normal mapping.
  
+ Curtain Wind Shader
+ The curtain felt flat so I added a wind effect to make the curtain actually move like a curtain. This was done by using a sine wave function to modify the x and z values of the vertices but since the bottom of curtains move more than the top I added a y threshold to only have some of the vertices move much more near the bottom of the object. Making the curtains feel more real and immersing the player in the world more. <img width="174" height="400" alt="image" src="https://github.com/user-attachments/assets/bc171065-a8ed-498b-852f-64316de34892" /> <img width="121" height="377" alt="image" src="https://github.com/user-attachments/assets/7c31ed30-4181-4c42-bddf-6908078bd31d" />
+
+
+ 
+ Outline Shader
+ The game is about a child's imagination so every object that the kid imagines to be there or something it shouldn't be it should be distinct. This mean they will have an outline shader that has a light and dark color around the object to emphasize certain objects in the scene. This was done by having 2 outline passes which move the vertices along their normal vector to have it be larger than the object and output a unlit color. For this to work it also needs to cull the front for the first 2 passes then the last pass actually draws the object inside the outlines. <img width="338" height="293" alt="image" src="https://github.com/user-attachments/assets/d34907b8-8dcb-43df-bb87-0605e35111de" />
+
+ 
+ Godray Light shader
+ Since there is light coming in from the window a nice addition was to give it a "god ray" effect meaning there is now a particle system imitating streaks of light coming from the window. There is another particle system that imitates dust particles making the light feel more realistic. The last part is the actual cube object that has a transparency shader that as the object vertices move down the transparency of the object is greater than above. This is done by checking the objects global position and adjusting the transparency based on that. <img width="446" height="428" alt="image" src="https://github.com/user-attachments/assets/a526f66d-d94c-4196-9ac3-3e13bf5e4f40" />
+
