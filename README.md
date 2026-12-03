@@ -146,7 +146,7 @@ Skybox - https://opengameart.org/content/cloudy-skyboxes-0
 Water bump map - https://www.cadhatch.com/seamless-water-textures 
 tv error texture - https://www.shutterstock.com/image-illustration/seamless-no-signal-transmission-error-color-2175982267 
 
-
+----------------------------------------------------------
  **Final Project Submission**
 
  **Ryan's Contributions**
@@ -165,4 +165,18 @@ tv error texture - https://www.shutterstock.com/image-illustration/seamless-no-s
  
  Godray Light shader
  Since there is light coming in from the window a nice addition was to give it a "god ray" effect meaning there is now a particle system imitating streaks of light coming from the window. There is another particle system that imitates dust particles making the light feel more realistic. The last part is the actual cube object that has a transparency shader that as the object vertices move down the transparency of the object is greater than above. This is done by checking the objects global position and adjusting the transparency based on that. <img width="446" height="428" alt="image" src="https://github.com/user-attachments/assets/a526f66d-d94c-4196-9ac3-3e13bf5e4f40" />
+
+
+ **Rob's Contributions**
+
+Decal Shader
+The boards in the back felt pretty empty, so I used a decal shader to add a kids drawing to one of the boards. It works by adding the decal sprite on top of the other one, and changing the tiling and offset to make it fit where you want. However, in order for it to work properly, the decal needs to be surrounded by a transparent border. The decal enhances the game by giving more character to the room and more background about the kid who lives there and is imagining the events of the game. <img width="800" height="403" alt="image" src="https://github.com/user-attachments/assets/d9709017-6ab4-4b49-ab3e-faae11719862" />
+
+
+Hologram Shader
+The room felt a bit empty, so I added a cool toy holographic basketball to the shelf to fill up the space and add some more visual intrigue. It works by basically making a rimlight shader that is transparent to give it its outline, and then adding rings that scroll down by following a sine wave's y value. I feel like this enhances the game because it adds more visual variety to the scene, and makes the room itself feel more lived in. <img width="296" height="282" alt="image" src="https://github.com/user-attachments/assets/44a1d023-c5e4-4627-9941-75fd1cec5b6e" /> <img width="311" height="296" alt="image" src="https://github.com/user-attachments/assets/4307e4ff-ad7a-4316-874f-67a53366bbf4" />
+
+
+Ball Shader
+The ball felt like it was just a sphere, so I gave it Phong lighting alongside its texture. That way it would look more like rubber, while also having a bumpy texture. The Phong works by combining Ambient, Diffuse, and Specular together into one lighting module. The texture works using a normal map, which converts rgb to normal values, making the flat object look like it has detailed texture. I feel like this enhances the game by making the ball actually feel like a ball instead of just a bumpy sphere. <img width="296" height="251" alt="image" src="https://github.com/user-attachments/assets/3d1ce519-ea50-4857-ad51-081216802614" />
 
