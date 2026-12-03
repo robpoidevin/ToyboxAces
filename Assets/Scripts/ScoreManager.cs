@@ -18,7 +18,6 @@ public class ScoreManager : MonoBehaviour
 
     void OnTriggerEnter(Collider collider)
     {
-        Debug.Log(collider.gameObject.name);
         if (collider.gameObject.tag == "Ring")
         {
             check = collider.gameObject.GetComponent<RingScore>();
