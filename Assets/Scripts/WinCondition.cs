@@ -18,4 +18,8 @@ public class WinCondition : MonoBehaviour
     {
         SceneManager.LoadScene("YOU WIN!");
     }
+    public void PlayGame()
+    {
+        SceneManager.LoadScene("Main");
+    }
 }
