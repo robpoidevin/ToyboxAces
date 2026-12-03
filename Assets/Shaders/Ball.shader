@@ -24,7 +24,8 @@ Shader "Custom/Ball"
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
 
             struct Attributes
-            {  
+            {
+                float4 positionOS : POSITION;
                 float3 normalOS : NORMAL;
                 float2 uv : TEXCOORD0;
                 float4 tangentOS : TANGENT;
